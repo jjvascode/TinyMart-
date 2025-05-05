@@ -1,0 +1,41 @@
+Name: Juan Vasquez
+Email: me@gmail.com
+Balance: $56.49
+Cart Information: 
+
+[Movie]
+Product ID: 4	Product Name: Sound of Music
+Price: $8.99	Product Review Rate: 9.2
+Film Rating:G
+Release Year: 1965
+Run Time: 175
+Director: Robert Wise
+
+[Music]
+Product ID: 3	Product Name: Dear Mama
+Price: $6.55	Product Review Rate: 9.5
+Singers Name: 2 Pac
+Genre: Rap
+
+[Game]
+Product ID: 8	Product Name: Call of Duty
+Price: $25.55	Product Review Rate: 8.99
+Console: Xbox
+Version: 2
+
+[E BooK]
+Product ID: 6	Product Name: The Old Man and The Sea
+Price: $8.55	Product Review Rate: 9.5
+Author: Ernest Hemmingway
+Pages: 127
+
+[Paper Book]
+Product ID: 7	Product Name: The Great Gatsby
+Price: $7.99	Product Review Rate: 9.3
+Author: F.Scott Fitzgerald
+Pages: 208
+
+=======Cart Summary=======
+Total amount of purchases: 5
+Total cost of purchases: $57.63
+Average Cost: $11.53
