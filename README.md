@@ -1,7 +1,7 @@
 ##### Name: Juan Vasquez
 ##### Student ID: 105978330
 ##### Class: CSCI 2312 Section 02
-##### Due Date: May 07, 2023
+
 ---
 # Read Me   
 
